@@ -2,7 +2,7 @@ import { IoHeartCircleSharp } from "react-icons/io5";
 import { FaTelegramPlane } from "react-icons/fa";
 const Hero = () => {
   return (
-    <section className="lg:h-lvh h-[60vh] lg:px-32 px-5 lg:py-10   ">
+    <section className="lg:h-lvh h-[80vh] lg:px-32 px-5 lg:py-10   ">
       <div className="text-white flex  lg:flex-row md:min-h-[80vh] flex-col lg:justify-between items-center pt-4  ">
         <div className="w-full  md:min-h-[40vh] lg:min-h-min lg:w-full">
           <div>
