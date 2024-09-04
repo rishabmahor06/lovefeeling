@@ -76,7 +76,7 @@ const Interest = () => {
                 {" "}
                 <p className=" text-white  " >{item.images}</p>
               </div>
-              <div className=" text-white font-bold text-[25px] ">
+              <div className=" text-white font-semibold text-[25px] ">
                 {" "}
                 {item.title}{" "}
               </div>
