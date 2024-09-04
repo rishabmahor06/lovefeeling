@@ -1,0 +1,80 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  scroll-behavior: smooth;
+  scroll-margin: 120px;
+  box-sizing: border-box;
+  font-family: "poppins", "sans-serif";
+  
+}
+::selection {
+  /* color: red; */
+  background:#ca98433a;
+}
+
+:root {
+  --bg-color: #141414;
+  --second-bg-color: #1f242d;
+  --text-color: #fff;
+  --main-color: #43f59c;
+}
+
+/* **************scrollbar******************* */
+::-webkit-scrollbar {
+  width: 10px;
+  background-color: var(--second-bg-color);
+}
+
+::-webkit-scrollbar-thumb {
+  height: 50px;
+  background-clip: content-box;
+  background: linear-gradient( 
+    #CA9843,
+    #F2D272,
+  #F2D272,
+  #CA9843);
+
+  border: 1px solid rgba(0, 0, 0, 1);
+  border-radius: 30px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient( 
+    #CA9843,
+  #F2D272,
+  #F2D272,
+  #CA9843);
+}
+body {
+
+  background: black;
+  selection {
+    background: red;
+    color: #fff;
+  }
+}
+@layer utilities {
+  .flexCenter {
+    @apply flex items-center justify-center;
+  }
+  .flexBetween {
+    @apply flex items-center justify-between;
+  }
+  .flexAround {
+    @apply flex items-center justify-around;
+  }
+  .flexStart {
+    @apply flex items-center justify-start;
+  }
+  .heading {
+    @apply text-4xl font-bold text-gray-800;
+  }
+  .content-box {
+    @apply px-2 md:px-16 lg:px-24 mx-auto;
+  }
+}
