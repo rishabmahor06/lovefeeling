@@ -1,8 +1,8 @@
 import { IoHeartCircleSharp } from "react-icons/io5";
 const Hero = () => {
   return (
-    <section className="lg:min-h-lvh lg:px-32 px-5 lg:py-0 py-32 ">
-      <div className="text-white flex lg:flex-row md:min-h-[80vh] flex-col lg:justify-between items-center pt-4 lg:h-lvh">
+    <section className="lg:min-h-lvh lg:px-16 px-5 lg:py-0 ">
+      <div className="text-white flex  lg:flex-row md:min-h-[80vh] flex-col lg:justify-between items-center pt-4 ">
         <div className="w-full  md:min-h-[40vh] lg:min-h-min lg:w-full">
           <div>
             <div className="text-5xl lg:text-8xl ">

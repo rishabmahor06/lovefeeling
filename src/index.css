@@ -25,31 +25,24 @@
 }
 
 /* **************scrollbar******************* */
+/* Customize the scrollbar */
 ::-webkit-scrollbar {
-  width: 10px;
+  width: 5px;
   background-color: var(--second-bg-color);
 }
 
 ::-webkit-scrollbar-thumb {
   height: 50px;
   background-clip: content-box;
-  background: linear-gradient( 
-    #CA9843,
-    #F2D272,
-  #F2D272,
-  #CA9843);
-
-  border: 1px solid rgba(0, 0, 0, 1);
+  background: #F25244;
+  border: 1px solid rgba(0, 0, 0, 0.2);
   border-radius: 30px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: linear-gradient( 
-    #CA9843,
-  #F2D272,
-  #F2D272,
-  #CA9843);
+  background: #F25244;
 }
+
 body {
 
   background: #F2F2F2;
