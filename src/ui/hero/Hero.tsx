@@ -1,35 +1,42 @@
 import { IoHeartCircleSharp } from "react-icons/io5";
+import { FaTelegramPlane } from "react-icons/fa";
 const Hero = () => {
   return (
-    <section className="lg:min-h-lvh lg:px-16 px-5 lg:py-0 ">
-      <div className="text-white flex  lg:flex-row md:min-h-[80vh] flex-col lg:justify-between items-center pt-4 ">
+    <section className="lg:h-lvh lg:px-32 px-5 lg:py-10   ">
+      <div className="text-white flex  lg:flex-row md:min-h-[80vh] flex-col lg:justify-between items-center pt-4  ">
         <div className="w-full  md:min-h-[40vh] lg:min-h-min lg:w-full">
           <div>
             <div className="text-5xl lg:text-8xl ">
-              <p className=" lg:py-3 m in-h-20 lg:min-h-fit font-climate text-[#363636] tracking-wider">
+              <p className=" lg:py-3 m in-h-20 lg:min-h-fit font-climate text-white tracking-wider">
                 Join the{" "}
               </p>
-              <p className="mb-4 lg:mb-5 lg:text-5xl font-semibold font-climate text-[#F25244] tracking-wider">
+              <p className="mb-4 lg:mb-5 lg:text-5xl font-semibold font-climate text-[#F2358D] tracking-wider">
                 World's
               </p>
-              <p className=" lg:text-lg font-semibold text-gray-500 mb-5 text-sm ">
+              <p className=" lg:text-lg font-semibold text-gray-400 mb-5 text-sm ">
                 Largest Network of Singles!
               </p>
             </div>{" "}
             <a
               href="javaScript:;"
-              className="inline-flex items-center justify-center bg-pink-200 text-black font-semibold rounded-full px-6 py-3 uppercase transition-all cursor-pointer hover:bg-[#f2534453]"
+              className="inline-flex items-center justify-center bg-pink-200 text-black font-semibold rounded-full px-6 py-3 uppercase transition-all cursor-pointer hover:bg-[#f2358d6d]"
             >
               <span className="mr-2">
-                <IoHeartCircleSharp className="h-6 w-6 text-[#F25244] md:h-8 md:w-8 lg:h-10 lg:w-10" />
+                <IoHeartCircleSharp className="h-6 w-6 text-[#F2358D] hover:text-white md:h-8 md:w-8 lg:h-10 lg:w-10" />
               </span>
-              <span className="text-[#F25244]">Start Dating on Telegram</span>
+              <span className="text-[#F2358D] hover:text-white">Start Dating on Telegram</span>
             </a>
           </div>
         </div>
-        <div className="flexCenter h-[500px]  lg:w-full ">
+        <div className="flexCenter h-[400px] lg:h-[500px] lg:w-full  ">
+        <img src="/heart.png" alt="" className="animation lg:block hidden"  />
+        <img src="/textmessage.png" alt="" className="animation top-60 lg:right-[700px] lg:block hidden absolute"  />
+        <img src="/message.png" alt="" className="animation lg:top-40 lg:right-96 absolute right-4 top-80" />
+        <img src="/waiting.png" alt="" className=" animation top-[8rem] right-10 absolute lg:block hidden" />
+        <img src="/cloud.png" alt="" className="animation top-20 right-2 absolute lg:block hidden" />
+        <FaTelegramPlane className=" top-56 left-40 absolute text-[#F2358D] lg:block hidden " size={60}/>
           <img
-            className="lg:h-[500px] max-h-full max-w-full object-contain"
+            className=" max-w-full object-cover"
             src="/header_image.png"
           />
         </div>

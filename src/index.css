@@ -45,7 +45,7 @@
 
 body {
 
-  background: #F2F2F2;
+  background: black;
   /* selection {
     background: red;
     color: #fff;
@@ -70,4 +70,21 @@ body {
   .content-box {
     @apply px-2 md:px-16 lg:px-24 mx-auto;
   }
+}
+.custom-shadow {
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 10px; 
+ 
+}
+.animation{
+  animation: up-down 6s infinite linear;
+  /* top: 38%; */
+  /* right: 5%; */
+}
+@keyframes up-down {
+  0%, 100% {
+    transform: translateY(-20px);
+}
+50% {
+    transform: translateY(0);
+}
 }

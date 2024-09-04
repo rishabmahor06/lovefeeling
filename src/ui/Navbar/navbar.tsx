@@ -19,33 +19,7 @@ const Navbar: React.FC = () => {
             </a>
           </div>
 
-          {/* Centered Links */}
-          <div className="hidden md:flex flex-grow justify-center space-x-4">
-            <a
-              href="/"
-              className="text-black-600 font-bold hover:text-gray-800 px-3 py-2"
-            >
-              Home
-            </a>
-            <a
-              href="/about"
-              className="text-black-600 font-bold hover:text-gray-800 px-3 py-2"
-            >
-              About
-            </a>
-            <a
-              href="/services"
-              className="text-black-600 font-bold hover:text-gray-800 px-3 py-2"
-            >
-              Services
-            </a>
-            <a
-              href="/contact"
-              className="text-black-600 font-bold hover:text-gray-800 px-3 py-2"
-            >
-              Contact
-            </a>
-          </div>
+      
 
           <div className="btn lg:block hidden">
             <a

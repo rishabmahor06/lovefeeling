@@ -1,5 +1,7 @@
 import Hero from "./ui/hero/Hero";
+import Interest from "./ui/interest/Interest";
 import Navbar from "./ui/Navbar/navbar";
+import Tutorial from "./ui/tutorial/Tutorial";
 
 
 const App = () => {
@@ -8,6 +10,8 @@ const App = () => {
     <>
     <Navbar />
      <Hero/>
+     <Tutorial/>
+     <Interest/>
     </>
   );
 };
