@@ -105,6 +105,7 @@ body {
 }
 .gradientcss{
    background: linear-gradient(135deg, #fa2456, #ffffff);
+   background: linear-gradient(to right, #fc6767, #ec008c);
 }
 .air-balloon.one {
   animation-delay: 1s;
@@ -153,4 +154,25 @@ body {
   /* bottom: 0; */
   transform: translateY(280px);
   animation: message_move 8s linear infinite;
+}
+.chatsecure {
+ 
+  position: absolute;
+ /* left: 60px;
+  top: 225px; */
+  /*  width: 108px;
+  height: 290px;
+  background-image: url(../images/contact-shape-img-1.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  z-index: 9; */
+  animation: swing ease-in-out 1s infinite alternate;
+}
+@keyframes swing {
+  0% {
+    transform: rotate(3deg);
+  }
+  100% {
+    transform: rotate(-3deg);
+  }
 }

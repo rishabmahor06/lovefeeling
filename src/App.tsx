@@ -1,3 +1,4 @@
+import ChatSecure from "./ui/chatsecure/ChatSecure";
 import Hero from "./ui/hero/Hero";
 import Interest from "./ui/interest/Interest";
 import Navbar from "./ui/Navbar/navbar";
@@ -12,6 +13,7 @@ const App = () => {
      <Hero/>
      <Tutorial/>
      <Interest/>
+     <ChatSecure/>
     </>
   );
 };

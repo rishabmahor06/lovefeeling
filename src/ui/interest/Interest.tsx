@@ -30,7 +30,7 @@ const Interest = () => {
     },
   ];
   return (
-    <section className="lg:min-h-[60vh] lg:px-32 px-5 lg:py-0 py-12 bg-red-200">
+    <section className="lg:min-h-[60vh] lg:px-32 px-5 lg:py-10 py-12 bg-red-200 ">
       <div className="text-white flex lg:flex-row md:min-h-[50vh] flex-col lg:justify-between items-center ">
         <div className="w-full  md:min-h-[40vh] lg:min-h-min lg:w-full ">
           <div>
@@ -60,7 +60,7 @@ const Interest = () => {
           </div>{" "}
         </div>
       </div>
-      <div className=" flex flex-wrap  items-center justify-center gap-5 lg:gap-10 pt-5">
+      <div className=" flex flex-wrap  items-center justify-center gap-5 lg:gap-10 pt-5 lg:mb-10">
         {feature1.map((item, i) => (
           <div
             key={i}

@@ -18,13 +18,14 @@ const Hero = () => {
               </p>
             </div>{" "}
             <a
-              href="javaScript:;"
-              className="inline-flex items-center justify-center bg-pink-200 text-black font-semibold rounded-full px-6 py-3 uppercase transition-all cursor-pointer hover:bg-[#f2358d6d]"
+                  target='_blank'
+              href="https://t.me/LuvflingsBot"
+              className="inline-flex items-center justify-center bg-pink-200 text-black font-semibold rounded-full px-6 py-3 uppercase transition-all cursor-pointer"
             >
               <span className="mr-2">
                 <IoHeartCircleSharp className="h-6 w-6 text-[#F2358D] hover:text-white md:h-8 md:w-8 lg:h-10 lg:w-10" />
               </span>
-              <span className="text-[#F2358D] hover:text-white font-calibri">Start Dating on Telegram</span>
+              <span className="text-[#F2358D] font-calibri">Start Dating on Telegram</span>
             </a>
           </div>
         </div>
