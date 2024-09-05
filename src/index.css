@@ -2,6 +2,12 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+@font-face {
+  font-family: "Calibri";
+  src: url("/Calibri.ttf");
+  font-weight: normal;
+  font-style: normal;
+}
 
 * {
   margin: 0;
@@ -48,6 +54,13 @@ body {
   background: black;
   /* background-image: linear-gradient(to right, #ed5e7f 0%, #ce5d49 50%, #ed5e7f 100%); */
   background: linear-gradient(135deg, #fa2456, #ffffff);
+  /* background-image:url('/hd.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+ opacity: 0.5;
+ backdrop-filter: blur(10px); */
+ 
   /* selection {
     background: red;
     color: #fff;
@@ -89,4 +102,55 @@ body {
 50% {
     transform: translateY(0);
 }
+}
+.gradientcss{
+   background: linear-gradient(135deg, #fa2456, #ffffff);
+}
+.air-balloon.one {
+  animation-delay: 1s;
+}
+.air-balloon {
+  position: absolute;
+  /* right: 5%;
+  bottom: 0; */
+  transform: translateY(280px);
+  animation: message_move 8s linear infinite;
+}
+@keyframes message_move {
+  0% {
+    transform: translateY(280px);
+}
+100% {
+    transform: translateY(-1080px);
+}
+}
+.air-balloon.two {
+  animation-delay: 2s;
+  right: 20%;
+}
+.air-balloon.three {
+  animation-delay: 5s;
+  right: 10%;
+}
+.air-balloon-left.one {
+  animation-delay: 1s;
+}
+
+.air-balloon-left {
+  position: absolute;
+  left: 5%;
+  /* bottom: 0; */
+  transform: translateY(280px);
+  animation: message_move 8s linear infinite;
+}
+.air-balloon-left.two {
+  animation-delay: 2s;
+  left: 20%;
+}
+.air-balloon-left {
+  position: absolute;
+  left: 5%;
+  /* bottom: 0; */
+  transform: translateY(280px);
+  animation: message_move 8s linear infinite;
 }

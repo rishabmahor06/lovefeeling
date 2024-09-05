@@ -49,7 +49,7 @@ const Interest = () => {
             <p>
                 <img src="/heart.png" alt="" className="animation" />
             </p>
-            <p className=" lg:text-sm text-gray-500 font-semibold  text-sm font-calibri">
+            <p className=" lg:text-lg text-gray-500 font-semibold  text-sm font-calibri">
               At LuvFling, we believe shared interests are the foundation of
               strong connections. The more interests you list on your profile,
               the easier it is for others to find you. Increase your chances of
@@ -76,7 +76,7 @@ const Interest = () => {
                 {" "}
                 <p className=" text-white  " >{item.images}</p>
               </div>
-              <div className=" text-white font-semibold text-[25px] ">
+              <div className=" text-white font-semibold text-[25px] font-calibri ">
                 {" "}
                 {item.title}{" "}
               </div>
