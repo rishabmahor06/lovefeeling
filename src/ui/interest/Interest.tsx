@@ -66,9 +66,8 @@ const Interest = () => {
             key={i}
             className=" interest  relative w-[100vw] h-[35vh] md:w-[45%] lg:w-[20%]   "
           >
-            <div className={`interest_content ${
-        i % 2 === 0 ? "bg-[#f25344c7]" : "bg-[#F2358D]"
-      } rounded-3xl custom-shadow p-4`}>
+            <div className={`interest_content gradientcss
+       rounded-3xl custom-shadow p-4`}>
               <div
                 className="flex justify-center items-center mt-4 md:my-4 w-[65%] lg:w-[80%] 
               "
