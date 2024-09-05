@@ -2,7 +2,7 @@ import { FaTelegramPlane } from "react-icons/fa";
 
 const ChatSecure = () => {
   return (
-    <div className="relative grid lg:h-lvh w-full grid-cols-1 md:grid-cols-2 lg:px-32 bg-white overflow-hidden lg:pt-0 pt-10">
+    <div className="relative grid lg:h-lvh w-full grid-cols-1 md:grid-cols-2 lg:px-32 bg-white overflow-hidden lg:pt-0 pt-10 ">
       <div className="flex h-full w-full items-center justify-center ">
         <img
           src="https://webstrot.com/html/fervor/html/images/app-img.png"
@@ -39,6 +39,15 @@ const ChatSecure = () => {
       <div className="chatsecure right-2 lg:block hidden">
         <img src="/balloon.webp" alt="balloon" loading="lazy" />
       </div>
+<<<<<<< HEAD
+=======
+      <div className="air-balloon-left one lg:block hidden">
+        <img src="/balloon2.webp" alt="balloon" loading="lazy" />
+      </div>
+      <div className="air-balloon-left two lg:block hidden">
+        <img src="/balloon2.webp" alt="balloon" loading="lazy" />
+      </div>
+>>>>>>> 3d965bfdf137209aa323e03e0110ba4ecf711cb9
     </div>
   );
 };
