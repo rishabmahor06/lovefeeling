@@ -46,6 +46,8 @@
 body {
 
   background: black;
+  background-image: linear-gradient(to right, #fa2456 0%, #fd735a 50%, #fa2456 100%);
+  background: linear-gradient(135deg, #fa2456, #ffffff);
   /* selection {
     background: red;
     color: #fff;

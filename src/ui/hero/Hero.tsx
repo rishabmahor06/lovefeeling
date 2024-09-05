@@ -10,10 +10,10 @@ const Hero = () => {
               <p className=" lg:py-3 m in-h-20 lg:min-h-fit font-climate text-white tracking-wider">
                 Join the{" "}
               </p>
-              <p className="mb-4 lg:mb-5 lg:text-5xl font-semibold font-climate text-[#F2358D] tracking-wider">
+              <p className="mb-4 lg:mb-5 lg:text-5xl font-semibold font-climate text-[#000] tracking-wider">
                 World's
               </p>
-              <p className=" lg:text-lg font-semibold text-gray-400 mb-5 text-sm ">
+              <p className=" lg:text-lg font-semibold text-gray-300 mb-5 text-sm ">
                 Largest Network of Singles!
               </p>
             </div>{" "}
@@ -34,7 +34,7 @@ const Hero = () => {
         <img src="/message.png" alt="" className="animation lg:top-40 lg:right-96 absolute right-4 top-80" />
         <img src="/waiting.png" alt="" className=" animation top-[8rem] right-10 absolute lg:block hidden" />
         <img src="/cloud.png" alt="" className="animation top-20 right-2 absolute lg:block hidden" />
-        <FaTelegramPlane className=" top-56 left-40 absolute text-[#F2358D] lg:block hidden " size={60}/>
+        <FaTelegramPlane className=" top-56 left-40 absolute text-[#fff] lg:block hidden " size={60}/>
           <img
             className=" max-w-full object-cover"
             src="/header_image.png"
