@@ -85,6 +85,7 @@ const Map: React.FC = () => {
             className="lg:w-[60%] h-full object-cover mx-auto"
             src="https://assets.exercism.org/assets/world-map-dee6c568ffcf836ba56816f08dccefebaaf05cf6.png"
             alt="World Map"
+            loading="lazy"
           />
 
           <div

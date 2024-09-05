@@ -13,7 +13,7 @@ const DatingGuide = () => {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <div className="p-6 bg-gray-100  rounded-lg shadow-md flex items-center">
-            <img src="/dating1.png" alt="Phone" className="mr-4 h-24" />
+            <img src="/dating1.png" alt="Phone" className="mr-4 h-24" loading="lazy"/>
             <div>
               <h3 className="text-xl font-bold text-gray-900 font-calibri">
                 Get Started in <span className="text-red-500">2 minutes!</span>
@@ -22,7 +22,7 @@ const DatingGuide = () => {
           </div>
 
           <div className="p-6 bg-gray-100 rounded-lg shadow-md flex items-center">
-            <img src="https://d33tflfwlj5scn.cloudfront.net/static/landing-flirt/img/slider2.png" alt="Profile" className="rounded-full mr-4 h-24" />
+            <img src="/dating2.png" alt="Profile" className="rounded-full mr-4 h-24" loading="lazy"/>
             <div>
               <h3 className="text-xl font-bold text-gray-900 font-calibri">
                 Like or dislike people around you
@@ -31,7 +31,7 @@ const DatingGuide = () => {
           </div>
 
           <div className="p-6 bg-gray-100 rounded-lg shadow-md flex items-center">
-            <img src="https://d33tflfwlj5scn.cloudfront.net/static/landing-flirt/img/hearts.svg" alt="Chat" className="w-1/2 mr-4 h-24" />
+            <img src="/dating3.svg" alt="Chat" className="w-1/2 mr-4 h-24" loading="lazy" />
             <div>
               <h3 className="text-xl font-bold text-gray-900 font-calibri">
                 Open private chat with your match
@@ -40,7 +40,7 @@ const DatingGuide = () => {
           </div>
 
           <div className="p-6 bg-gray-100 rounded-lg shadow-md flex items-center">
-            <img src="https://d33tflfwlj5scn.cloudfront.net/static/landing-flirt/img/feelings.svg" alt="Gift" className="w-1/2 mr-4 h-24" />
+            <img src="/dating4.svg" alt="Gift" className="w-1/2 mr-4 h-24" loading="lazy"/>
             <div>
               <h3 className="text-xl font-bold text-gray-900 font-calibri">
                 Exchange gifts
