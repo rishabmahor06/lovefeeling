@@ -2,13 +2,13 @@ import { IoHeartCircleSharp } from "react-icons/io5";
 import { FaTelegramPlane } from "react-icons/fa";
 const Hero = () => {
   return (
-    <section className="lg:h-lvh h-[90vh]  lg:px-32 px-5 py-10   ">
+    <section className="  lg:h-lvh h-[90vh]  lg:px-32 px-5 py-10   ">
       <div className="text-white flex  lg:flex-row md:min-h-[80vh] flex-col lg:justify-between items-center pt-4  ">
         <div className="w-full  md:min-h-[40vh] lg:min-h-min lg:w-full">
           <div>
             <div className="text-5xl lg:text-8xl ">
               <p className=" lg:py-3 m in-h-20 lg:min-h-fit font-climate text-white tracking-wider">
-                Join the{" "}
+                Join the
               </p>
               <p className="mb-4 lg:mb-5 lg:text-5xl font-semibold font-climate text-[#F2358D] tracking-wider">
                 World's
@@ -16,7 +16,7 @@ const Hero = () => {
               <p className=" lg:text-lg font-semibold text-gray-400 mb-5 text-sm ">
                 Largest Network of Singles!
               </p>
-            </div>{" "}
+            </div>
             <a
               href="javaScript:;"
               className="inline-flex items-center justify-center bg-pink-200 text-black font-semibold rounded-full px-6 py-3 uppercase transition-all cursor-pointer hover:bg-[#f2358d6d]"

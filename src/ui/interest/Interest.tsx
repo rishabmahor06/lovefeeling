@@ -30,7 +30,7 @@ const Interest = () => {
     },
   ];
   return (
-    <section className="lg:min-h-[60vh] lg:px-32 px-5 lg:py-0 py-12 bg-red-100">
+    <section className="lg:min-h-[60vh] lg:px-32 px-5  lg:py-24 py-12 bg-red-100">
       <div className="text-white flex lg:flex-row md:min-h-[50vh] flex-col lg:justify-between items-center ">
         <div className="w-full  md:min-h-[40vh] lg:min-h-min lg:w-full ">
           <div>
