@@ -29,15 +29,17 @@ const Hero = () => {
           </div>
         </div>
         <div className="flexCenter h-[400px] lg:h-[500px] lg:w-full  ">
-        <img src="/heart.png" alt="" className="animation lg:block hidden"  />
-        <img src="/textmessage.png" alt="" className="animation top-60 lg:right-[700px] lg:block hidden absolute"  />
-        <img src="/message.png" alt="" className="animation lg:top-40 lg:right-96 absolute right-4 top-80" />
-        <img src="/waiting.png" alt="" className=" animation top-[8rem] right-10 absolute lg:block hidden" />
-        <img src="/cloud.png" alt="" className="animation top-20 right-2 absolute lg:block hidden" />
+        <img src="/heart.png" alt="heart" className="animation lg:block hidden" loading="lazy" />
+        <img src="/textmessage.png" alt="textmessage" className="animation top-60 lg:right-[700px] lg:block hidden absolute"  loading="lazy"/>
+        <img src="/message.png" alt="message" className="animation lg:top-40 lg:right-96 absolute right-4 top-80"loading="lazy" />
+        <img src="/waiting.png" alt="waiting" className=" animation top-[8rem] right-10 absolute lg:block hidden" loading="lazy"/>
+        <img src="/cloud.png" alt="cloud" className="animation top-20 right-2 absolute lg:block hidden" loading="lazy"/>
         <FaTelegramPlane className=" top-56 left-40 absolute text-[#fff] lg:block hidden " size={60}/>
           <img
             className=" max-w-full object-cover"
             src="/header_image.png"
+            alt='header'
+            loading="lazy"
           />
         </div>
       </div>

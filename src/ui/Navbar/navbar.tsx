@@ -15,7 +15,7 @@ const Navbar: React.FC = () => {
           {/* Brand and Button */}
           <div className="flex items-center space-x-4">
             <a href="/">
-              <img src="/logo.png" alt="" className="w-[200px]" />{" "}
+              <img src="/logo.png" alt="logo" className="w-[200px]" loading='lazy'/>{" "}
             </a>
           </div>
 

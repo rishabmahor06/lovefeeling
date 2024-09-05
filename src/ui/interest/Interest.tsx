@@ -30,7 +30,7 @@ const Interest = () => {
     },
   ];
   return (
-    <section className="lg:min-h-[60vh] lg:px-32 px-5 lg:py-0 py-12 bg-red-100">
+    <section className="lg:min-h-[60vh] lg:px-32 px-5 lg:py-0 py-12 bg-red-200">
       <div className="text-white flex lg:flex-row md:min-h-[50vh] flex-col lg:justify-between items-center ">
         <div className="w-full  md:min-h-[40vh] lg:min-h-min lg:w-full ">
           <div>
@@ -47,7 +47,7 @@ const Interest = () => {
         <div className="flexCenter lg:w-full">
           <div>
             <p>
-                <img src="/heart.png" alt="" className="animation" />
+                <img src="/heart.png" alt="heart" className="animation" loading="lazy"/>
             </p>
             <p className=" lg:text-lg text-gray-500 font-semibold  text-sm font-calibri">
               At LuvFling, we believe shared interests are the foundation of

@@ -12,7 +12,7 @@ const Tutorial = () => {
     setModalOpen(false);
   };
   return (
-    <div className="lg:h-lvh flex flex-col md:flex-row items-center justify-center p-4 md:p-16 bg-white lg:px-32">
+    <div className="relative lg:h-lvh flex flex-col md:flex-row items-center justify-center p-4 md:p-16 bg-white lg:px-32 overflow-hidden">
       <div className="relative w-full md:w-1/2 h-96 md:h-full">
         <img
           src="https://templatekit.jegtheme.com/datera/wp-content/uploads/sites/169/2021/09/couple-on-a-date-e1632730771374.jpg"
@@ -53,19 +53,19 @@ const Tutorial = () => {
         </p>
       </div>
       <div className="air-balloon one right-2 lg:block hidden">
-			<img src="/balloon.webp" alt="balloon"/>
+			<img src="/balloon.webp" alt="balloon" loading="lazy"/>
 		</div>
     <div className="air-balloon two lg:block hidden">
-			<img src="/balloon.webp" alt="balloon"/>
+			<img src="/balloon.webp" alt="balloon" loading="lazy"/>
 		</div>
     <div className="air-balloon three lg:block hidden">
-			<img src="/balloon.webp" alt="balloon"/>
+			<img src="/balloon.webp" alt="balloon" loading="lazy"/>
 		</div>
     <div className="air-balloon-left one lg:block hidden">
-			<img src="/balloon.webp" alt="balloon"/>
+			<img src="/balloon.webp" alt="balloon" loading="lazy"/>
 		</div>
     <div className="air-balloon-left two lg:block hidden">
-			<img src="/balloon.webp" alt="balloon"/>
+			<img src="/balloon.webp" alt="balloon"loading="lazy" />
 		</div>
       <VideoModal
         isOpen={isModalOpen}
