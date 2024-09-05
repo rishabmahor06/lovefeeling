@@ -9,13 +9,13 @@ const Navbar: React.FC = () => {
   };
 
   return (
-    <nav className="mx-auto rounded-lg lg:my-4 my-0 lg:w-[80%] w-[100%] bg-white">
+    <nav className="mx-auto my-0 lg:w-[100%] w-[100%] bg-white ">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Brand and Button */}
-          <div className="flex items-center space-x-4">
+          <div className="flex logo items-center space-x-4">
             <a href="/">
-              <img src="/logo.png" alt="" className="w-[200px]" />{" "}
+              <img src="/logo.png" alt="logo" className="w-[200px]" loading='lazy'/>{" "}
             </a>
           </div>
 
