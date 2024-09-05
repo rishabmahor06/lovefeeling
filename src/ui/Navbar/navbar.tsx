@@ -26,8 +26,8 @@ const Navbar: React.FC = () => {
               href="javaScript:;"
               className="inline-flex gap-1 items-center justify-center bg-pink-200 text-black font-semibold rounded-full px-6 py-3  transition-all cursor-pointer hover:bg-[#f2534453]"
             >
-              <span className="text-[#F25244]  ">Telegram</span>
-              <FaTelegramPlane className="text-[#F25244] text-2xl" />
+              <span className="text-[#F2358D]  ">Telegram</span>
+              <FaTelegramPlane className="text-[#F2358D] text-2xl" />
             </a>
           </div>
 

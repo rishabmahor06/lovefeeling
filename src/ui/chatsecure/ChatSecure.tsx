@@ -39,15 +39,12 @@ const ChatSecure = () => {
       <div className="chatsecure right-2 lg:block hidden">
         <img src="/balloon.webp" alt="balloon" loading="lazy" />
       </div>
-<<<<<<< HEAD
-=======
       <div className="air-balloon-left one lg:block hidden">
         <img src="/balloon2.webp" alt="balloon" loading="lazy" />
       </div>
       <div className="air-balloon-left two lg:block hidden">
         <img src="/balloon2.webp" alt="balloon" loading="lazy" />
       </div>
->>>>>>> 3d965bfdf137209aa323e03e0110ba4ecf711cb9
     </div>
   );
 };

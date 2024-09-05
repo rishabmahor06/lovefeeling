@@ -1,4 +1,6 @@
+import AiDriven from "./ui/ai/AiDriven";
 import ChatSecure from "./ui/chatsecure/ChatSecure";
+import DatingGuide from "./ui/datingguide/DatingGuide";
 import Hero from "./ui/hero/Hero";
 import Interest from "./ui/interest/Interest";
 import Map from "./ui/map/Map";
@@ -13,6 +15,8 @@ const App = () => {
      <Tutorial/>
      <Interest/>
      <ChatSecure/>
+     <DatingGuide/>
+     <AiDriven/>
      <Map />
     </>
   );

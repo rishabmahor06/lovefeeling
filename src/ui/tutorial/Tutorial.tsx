@@ -70,7 +70,7 @@ const Tutorial = () => {
       <VideoModal
         isOpen={isModalOpen}
         onClose={closeModal}
-        videoUrl="https://www.youtube.com/embed/MLpWrANjFbI?si=WPcpksNs3ypOEtgD"
+        videoUrl="https://dqyfxpurxvr6i.cloudfront.net/Metadoge_Website.mp4"
       />
     </div>
   );

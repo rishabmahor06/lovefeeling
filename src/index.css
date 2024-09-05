@@ -183,7 +183,7 @@ body {
 /* Tooltip design */
 .tooltip {
   position: absolute;
-  background-color: #6f42c1;
+  background-color: #F2358D;
   color: white;
   padding: 10px;
   border-radius: 8px;
@@ -201,7 +201,7 @@ body {
   height: 10px;
   border-left: 10px solid transparent;
   border-right: 10px solid transparent;
-  border-top: 10px solid #6f42c1;
+  border-top: 10px solid #F2358D;
 }
 
 /* Bounce animation */
