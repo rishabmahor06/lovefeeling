@@ -22,11 +22,13 @@ const CalculateLove: React.FC = () => {
   };
 
   return (
-    <div className="calculatelove relative overflow-hidden p-6 lg:p-[100px] lg:pt-[50px] bg-white w-full">
-      <div className="heart_shape">
+    <div className="calculatelove relative overflow-hidden p-6 lg:p-[100px] lg:pt-[50px] bg-[#f6f7f9] w-full">
+      {/* <div className="heart_shape">
         <img src="/heartshape.webp" alt="Heart Shape" />
+      </div> */}
+  <div className='absolute inset-0 h-full w-full'>
+        <img src="/heartshape.webp" alt="heart background" className='w-full h-full object-cover shape1' />
       </div>
-
       <div className="love-calculater w-full float-left mt-16 text-center">
         <div className="love-result relative w-full h-full">
           <svg
@@ -63,7 +65,7 @@ const CalculateLove: React.FC = () => {
           <div className="enter-name relative w-full lg:w-1/2 lg:float-left">
             <label
               htmlFor="nameInput1"
-              className="block text-left lg:text-center pl-4 lg:pl-0 mb-4 text-sm text-gray-500"
+              className="block text-left lg:text-center pl-4 lg:pl-0 mb-4 text-sm text-[#F2358D] font-bold"
             >
               Your Name
             </label>
@@ -72,7 +74,7 @@ const CalculateLove: React.FC = () => {
               id="nameInput1"
               placeholder="Full Name"
               required
-              className="w-full lg:w-[210px] h-12 pl-7 border overflow-hidden border-gray-200 bg-white rounded-full outline-none"
+              className="w-full lg:w-[210px] h-12 pl-7 border-2 overflow-hidden border-[#F2358D] bg-white rounded-full outline-none"
             />
             <div className="custom-dashed-right absolute top-[-40px] right-[7.5px]"></div>
           </div>
@@ -80,7 +82,7 @@ const CalculateLove: React.FC = () => {
           <div className="enter-name my-4 lg:mt-0 relative w-full lg:w-1/2 lg:float-left">
             <label
               htmlFor="nameInput2"
-              className="block pl-4 lg:text-center lg:pl-0 text-left mb-4 text-sm text-gray-500"
+              className="block pl-4 lg:text-center lg:pl-0 text-left mb-4 text-sm text-[#F2358D] font-bold"
             >
               Your Crush
             </label>
@@ -89,7 +91,7 @@ const CalculateLove: React.FC = () => {
               id="nameInput2"
               placeholder="Crush Name"
               required
-              className="w-full  lg:w-[210px] h-12 pl-7 border overflow-hidden border-gray-200 bg-white rounded-full outline-none"
+              className="w-full  lg:w-[210px] h-12 pl-7 border-2 overflow-hidden border-[#F2358D] bg-white rounded-full outline-none"
             />
             <div className="custom-dashed-left absolute top-[-40px] left-[7.5px]"></div>
           </div>

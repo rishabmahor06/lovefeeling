@@ -22,9 +22,9 @@ const App = () => {
      <DatingGuide/>
      <AiDriven/>
      <Map />
-     <CalculateLove />
      <DatingExperience/>
      <WelcomeGift/>
+     <CalculateLove />
      <Footer />
     </>
   );

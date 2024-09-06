@@ -258,10 +258,6 @@ body {
 .animate-bottom-cntnt-grp {
   animation: bottom-cntnt-grp-anm 10s linear infinite;
 }
-<<<<<<< HEAD
-
-.heart_shape img {
-=======
 .custom-logo {
   filter: drop-shadow(2px 2px 4px #fff);
 }
@@ -273,7 +269,6 @@ body {
 }
 
  .shape1 {
->>>>>>> 0d6d16c2c83b30eb8a3abb748a3cdd6c00015780
   position: absolute;
   top: 0px;
   left: 0px;
@@ -284,7 +279,6 @@ body {
 @keyframes scaleAni {
   0% {
     transform: scale(1);
-<<<<<<< HEAD
   }
 
   50% {
@@ -348,13 +342,4 @@ body {
     display: none;
   }
 }
-=======
-}
-50% {
-    transform: scale(1.1);
-}
-100% {
-    transform: scale(1);
-}
-}
->>>>>>> 0d6d16c2c83b30eb8a3abb748a3cdd6c00015780
+
