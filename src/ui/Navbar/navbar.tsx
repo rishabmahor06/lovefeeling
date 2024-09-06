@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { FaTelegramPlane } from "react-icons/fa";
+
 
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -9,18 +9,18 @@ const Navbar: React.FC = () => {
   };
 
   return (
-    <nav className="mx-auto my-0 lg:w-[100%] w-[100%] bg-white ">
+    <nav className="mx-auto my-0 lg:w-[100%] w-[100%] shadow-lg">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Brand and Button */}
-          <div className="flex logo items-center space-x-4">
+          <div className="flex logo items-center space-x-4 ">
             <a href="/">
-              <img src="/logo.png" alt="logo" className="w-[200px]" loading='lazy'/>{" "}
+              <img src="/logo.png" alt="logo" className="w-[200px] custom-logo" loading='lazy'/>{" "}
             </a>
           </div>
 
       
-
+{/* 
           <div className="btn lg:block hidden">
             <a
               href="javaScript:;"
@@ -29,7 +29,7 @@ const Navbar: React.FC = () => {
               <span className="text-[#F2358D]  ">Telegram</span>
               <FaTelegramPlane className="text-[#F2358D] text-2xl" />
             </a>
-          </div>
+          </div> */}
 
           {/* Mobile Menu Button */}
           <div className="-mr-2 flex md:hidden">

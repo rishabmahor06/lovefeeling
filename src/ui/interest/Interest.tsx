@@ -38,7 +38,7 @@ const Interest = () => {
               <p className=" lg:py-3 m in-h-20 lg:min-h-fit font-climate text-[#F2358D] tracking-wider">
                 Discover
               </p>
-              <p className=" lg:text-4xl font-bold text-[#363636] mb-5 text-sm font-calibri">
+              <p className=" lg:text-4xl font-bold text-[#363636] mb-5 text-2xl font-calibri">
                 Shared Interests
               </p>
             </div>{" "}

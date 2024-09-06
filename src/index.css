@@ -246,3 +246,13 @@ body {
 .animate-bottom-cntnt-grp {
   animation: bottom-cntnt-grp-anm 10s linear infinite;
 }
+.custom-logo {
+  filter: drop-shadow(2px 2px 4px #fff);
+}
+.social a:hover {
+  background: #ec008c;
+  background: linear-gradient(to right, #fc6767, #ec008c);
+  color: #ffffff;
+  border-color: transparent;
+}
+
