@@ -220,3 +220,29 @@ body {
     transform: translateY(-10px);
   }
 }
+@keyframes top-cntnt-grp-anm {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-1600px); }
+}
+
+@keyframes middle-cntnt-grp-anm {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-2100px); }
+}
+
+@keyframes bottom-cntnt-grp-anm {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-1300px); }
+}
+
+.animate-top-cntnt-grp {
+  animation: top-cntnt-grp-anm 10s linear infinite;
+}
+
+.animate-middle-cntnt-grp {
+  animation: middle-cntnt-grp-anm 10s linear infinite;
+}
+
+.animate-bottom-cntnt-grp {
+  animation: bottom-cntnt-grp-anm 10s linear infinite;
+}
