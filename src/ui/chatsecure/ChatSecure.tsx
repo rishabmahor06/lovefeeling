@@ -2,10 +2,13 @@ import { FaTelegramPlane } from "react-icons/fa";
 
 const ChatSecure = () => {
   return (
-    <div className="relative grid lg:h-lvh w-full grid-cols-1 md:grid-cols-2 lg:px-32 bg-white overflow-hidden lg:pt-0 pt-10 ">
+    <div className="relative grid lg:h-lvh w-full grid-cols-1 md:grid-cols-2 lg:px-32 bg-[#f6f7f9] overflow-hidden lg:pt-0 pt-10 ">
+       <div className='absolute inset-0 h-full w-full'>
+        <img src="/heartshape.webp" alt="heart background" className='w-full h-full object-cover shape1' />
+      </div>
       <div className="flex h-full w-full items-center justify-center ">
         <img
-          src="https://webstrot.com/html/fervor/html/images/app-img.png"
+          src="/securechat.png"
           alt="chatsecure"
         />
       </div>
