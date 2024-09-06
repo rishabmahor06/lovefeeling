@@ -7,6 +7,7 @@ export default {
         climate:  "Climate Crisis",
         calibri: "Calibri",
       },
+      
     },
   },
   plugins: [],

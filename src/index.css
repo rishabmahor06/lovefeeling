@@ -169,7 +169,7 @@ body {
   left: 5%;
   /* bottom: 0; */
   transform: translateY(280px);
-  animation:swing ease-in-out 1s infinite alternate;
+  animation: swing ease-in-out 1s infinite alternate;
 }
 @keyframes swing {
   0% {
@@ -183,7 +183,7 @@ body {
 /* Tooltip design */
 .tooltip {
   position: absolute;
-  background-color: #F2358D;
+  background-color: #f2358d;
   color: white;
   padding: 10px;
   border-radius: 8px;
@@ -201,7 +201,7 @@ body {
   height: 10px;
   border-left: 10px solid transparent;
   border-right: 10px solid transparent;
-  border-top: 10px solid #F2358D;
+  border-top: 10px solid #f2358d;
 }
 
 /* Bounce animation */
@@ -221,18 +221,30 @@ body {
   }
 }
 @keyframes top-cntnt-grp-anm {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-1600px); }
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-1600px);
+  }
 }
 
 @keyframes middle-cntnt-grp-anm {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-2100px); }
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-2100px);
+  }
 }
 
 @keyframes bottom-cntnt-grp-anm {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-1300px); }
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-1300px);
+  }
 }
 
 .animate-top-cntnt-grp {
@@ -245,4 +257,79 @@ body {
 
 .animate-bottom-cntnt-grp {
   animation: bottom-cntnt-grp-anm 10s linear infinite;
+}
+
+.heart_shape img {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  height: auto;
+  animation: scaleAni 4s linear infinite;
+}
+@keyframes scaleAni {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.calculate_love-bg {
+  backdrop-filter: blur(10px);
+  box-shadow: #fa2456be 0px 40px 70px 0px;
+}
+
+.love-result .circle .circle__path {
+  stroke-dashoffset: 1000;
+  stroke-width: 2;
+  stroke-opacity: 1;
+  stroke-dasharray: 20, 20;
+  fill: none;
+  animation: dash 10s linear infinite;
+}
+@keyframes dash {
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+/* Custom CSS */
+.custom-dashed-right {
+  border: 1px dashed #e2e2e2;
+  height: 105px;
+  width: 165px;
+  border-left: 0;
+  border-top: 0;
+}
+
+.custom-dashed-left {
+  border: 1px dashed #e2e2e2;
+  height: 105px;
+  width: 165px;
+  border-right: 0;
+  border-top: 0;
+}
+
+.circle {
+  width: 620px;
+  height: 300px;
+  margin: 0 auto;
+}
+
+.main-btn {
+  background-size: 300%;
+}
+@media (max-width: 950px) {
+  .custom-dashed-right {
+    display: none;
+  }
+
+  .custom-dashed-left {
+    display: none;
+  }
 }
