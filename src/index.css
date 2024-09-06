@@ -256,3 +256,22 @@ body {
   border-color: transparent;
 }
 
+ .shape1 {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  height: auto;
+  animation: scaleAni 4s linear infinite;
+}
+@keyframes scaleAni {
+  0% {
+    transform: scale(1);
+}
+50% {
+    transform: scale(1.1);
+}
+100% {
+    transform: scale(1);
+}
+}

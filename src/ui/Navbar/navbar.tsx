@@ -1,12 +1,11 @@
-import React, { useState } from "react";
-
+import React from "react";
 
 const Navbar: React.FC = () => {
-  const [isOpen, setIsOpen] = useState(false);
+  // const [isOpen, setIsOpen] = useState(false);
 
-  const toggleMenu = () => {
-    setIsOpen(!isOpen);
-  };
+  // const toggleMenu = () => {
+  //   setIsOpen(!isOpen);
+  // };
 
   return (
     <nav className="mx-auto my-0 lg:w-[100%] w-[100%] shadow-lg">
@@ -15,12 +14,16 @@ const Navbar: React.FC = () => {
           {/* Brand and Button */}
           <div className="flex logo items-center space-x-4 ">
             <a href="/">
-              <img src="/logo.png" alt="logo" className="w-[200px] custom-logo" loading='lazy'/>{" "}
+              <img
+                src="/logo.png"
+                alt="logo"
+                className="w-[200px] custom-logo"
+                loading="lazy"
+              />{" "}
             </a>
           </div>
 
-      
-{/* 
+          {/* 
           <div className="btn lg:block hidden">
             <a
               href="javaScript:;"
@@ -32,7 +35,7 @@ const Navbar: React.FC = () => {
           </div> */}
 
           {/* Mobile Menu Button */}
-          <div className="-mr-2 flex md:hidden">
+          {/* <div className="-mr-2 flex md:hidden">
             <button
               onClick={toggleMenu}
               type="button"
@@ -63,12 +66,12 @@ const Navbar: React.FC = () => {
                 )}
               </svg>
             </button>
-          </div>
+          </div> */}
         </div>
       </div>
 
       {/* Mobile Menu */}
-      {isOpen && (
+      {/* {isOpen && (
         <div className="md:hidden">
           <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
             <a
@@ -97,7 +100,7 @@ const Navbar: React.FC = () => {
             </a>
           </div>
         </div>
-      )}
+      )} */}
     </nav>
   );
 };
