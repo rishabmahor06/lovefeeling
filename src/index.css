@@ -188,7 +188,7 @@ body {
   padding: 10px;
   border-radius: 8px;
   text-align: center;
-  animation: bounce 1s ease;
+  animation: bounce 1s ease infinite;
 }
 
 /* Tooltip arrow */
@@ -341,4 +341,9 @@ body {
   .custom-dashed-left {
     display: none;
   }
+  .tooltip{
+    padding: 4px 6px;
+    font-size: 10px;
+  }
 }
+

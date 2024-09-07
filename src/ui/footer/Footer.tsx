@@ -22,13 +22,13 @@ const Footer: React.FC = () => {
       Start Your <span className="text-[#F2358D] font-calibri"> LuvFlings </span>Journey Today!
       </div>
       <div className="mb-6 w-full mx-auto flex items-center justify-center social ">
-         <a href="https://t.me/LuvflingsBot" className="mx-2 text-white text-xl w-10 h-10 p-2 rounded-full " target='_blank'>
+         <a href="https://t.me/LuvflingsBot" className="mx-2 border border-white text-white text-xl w-10 flex justify-center items-center h-10 p-2 rounded-full " target='_blank'>
          <FaTelegramPlane  />
         </a>
-        <a href="#" className="mx-2 text-white text-xl  w-10 h-10 p-2 rounded-full "  target='_blank'>
+        <a href="#" className="mx-2 text-white text-xl border border-white w-10 flex justify-center items-center h-10 p-2 rounded-full "  target='_blank'>
          <FaXTwitter  />
         </a>
-        <a href="#" className="mx-2 text-white text-xl  w-10 h-10 p-2 rounded-full  "  target='_blank'>
+        <a href="#" className="mx-2 text-white text-xl border border-white w-10 flex justify-center items-center h-10 p-2 rounded-full "  target='_blank'>
          <FaInstagram/>
         </a>
       
