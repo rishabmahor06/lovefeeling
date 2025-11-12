@@ -16,7 +16,7 @@ const App = () => {
     <>
     <Navbar />
      <Hero/>
-     <Tutorial/>
+     <Tutorial/>        
      <Interest/>
      <ChatSecure/>
      <DatingGuide/>
